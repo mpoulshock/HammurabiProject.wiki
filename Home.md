@@ -14,6 +14,6 @@ Project mechanics:
 Other:
 * [[Further reading, etc.|External references]]
 
-For more information, contact [[Michael Poulshock|http://www.linkedin.com/in/mpoulshock]] at michael.poulshock@gmail.com.
+For more information, contact [[Michael Poulshock|http://www.linkedin.com/in/mpoulshock]] at mpoulshock@gmail.com.
 
 <a href="http://www.fastcase.com/fastcase50-winners-2012/ "><img src="http://www.fastcase.com/wp-content/uploads/2012/07/FC50-Badge.png" border="0" /></a>
