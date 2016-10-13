@@ -6,8 +6,8 @@ The big picture:
 
 Project mechanics:
 * [[Project structure]]
-* [[DSL tutorial]]
-* [[DSL syntax reference]]
+* [[DSL tutorial|https://github.com/mpoulshock/HammurabiProject/tree/master/Code/DSL]]
+* [[DSL syntax reference|https://github.com/mpoulshock/HammurabiProject/tree/master/Code/DSL]]
 * [[License|https://github.com/mpoulshock/HammurabiProject/blob/master/LICENSE]]
 
 Other:
