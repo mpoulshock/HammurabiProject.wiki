@@ -12,7 +12,7 @@ Project mechanics:
 * [[License|https://github.com/mpoulshock/HammurabiProject/blob/master/LICENSE]]
 
 Other:
-* [[Further reading, etc.|External references]]
+* [[Further reading, etc.|Food for Thought]]
 
 For more information, contact [[Michael Poulshock|http://www.linkedin.com/in/mpoulshock]] at mpoulshock@gmail.com.
 
