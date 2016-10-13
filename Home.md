@@ -6,7 +6,6 @@ The big picture:
 
 Project mechanics:
 * [[Project structure]]
-* [[Contributing]]
 * [[DSL tutorial]]
 * [[DSL syntax reference]]
 * [[License|https://github.com/mpoulshock/HammurabiProject/blob/master/LICENSE]]
