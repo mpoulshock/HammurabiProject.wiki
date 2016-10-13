@@ -12,5 +12,5 @@ Not all of these are about Hammurabi directly...
 
 * Michael Poulshock's [[Legal Rebel video|http://www.youtube.com/watch?v=zbezZppq2mI]] (June 2013)
 * Michael Poulshock's [[Ignite talk|https://vimeo.com/64340133]] at [[ReInvent Law Silicon Valley|http://reinventlawsiliconvalley.com/]] (Mar. 8, 2013)
-* Michael Poulshock at the [[Legal Automation panel|https://github.com/mpoulshock/hammurabi/wiki/Remarks-at-NELIC]] at the New and Emerging Legal Infrastructures Conference (April 2011)
+* Michael Poulshock at the [[Legal Automation panel|Remarks-at-NELIC]] at the New and Emerging Legal Infrastructures Conference (April 2011)
 * Clay Shirky at TED: [[How the Internet will (one day) transform government|http://www.ted.com/talks/clay_shirky_how_the_internet_will_one_day_transform_government.html]]
