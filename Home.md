@@ -9,11 +9,9 @@ Project mechanics:
 * [[Contributing]]
 * [[DSL tutorial]]
 * [[DSL syntax reference]]
-* [[License|https://github.com/mpoulshock/hammurabi/blob/master/License.txt]]
+* [[License|https://github.com/mpoulshock/HammurabiProject/blob/master/LICENSE]]
 
 Other:
-* [[About the founder]]
-* [[FAQ|https://github.com/mpoulshock/hammurabi/wiki/FAQ]]
 * [[Further reading, etc.|External references]]
 
 For more information, contact [[Michael Poulshock|http://www.linkedin.com/in/mpoulshock]] at michael.poulshock@gmail.com.
